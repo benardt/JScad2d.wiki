@@ -23,3 +23,4 @@ A View contains drawing data:
 * _shapes_: closed shape defined by its points. Can be filled (hatch or color)
 * _points_
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/DIN_69893_hsk_63a_drawing.png/210px-DIN_69893_hsk_63a_drawing.png)
