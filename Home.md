@@ -7,7 +7,7 @@ To draw a part, you need
 * format
 * dimensions
 
-![](http://www.cadsolutionsllc.com/images/HUB%20-%202D%20Drawing.jpg)
+<img src="http://www.cadsolutionsllc.com/images/HUB%20-%202D%20Drawing.jpg" />
 
 ## Header
 
