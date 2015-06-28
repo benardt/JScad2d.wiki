@@ -19,7 +19,7 @@ Parameters list is a very useful feature. Instead to manipulate number when you 
 
 _View_ is front view, size view, top view... A _view_ is a set of _shapes_. 
 
-Contains drawing data:
-* _shapes_: close shape define by its points. Can be filled (hatch or color)
+A View contains drawing data:
+* _shapes_: closed shape defined by its points. Can be filled (hatch or color)
 * _points_
 
